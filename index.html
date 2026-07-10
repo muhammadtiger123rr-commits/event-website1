@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lumière Events — Extraordinary Event Management & Luxury Experiences</title>
+<meta name="description" content="Award-winning luxury event management agency crafting extraordinary weddings, corporate events, concerts, launches, and private celebrations worldwide." />
+<meta name="keywords" content="event management, luxury events, wedding planner, corporate events, concert management, event agency" />
+<meta name="author" content="Lumière Events" />
+<meta property="og:title" content="Lumière Events — Extraordinary Event Management" />
+<meta property="og:description" content="Award-winning luxury event management agency." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="stylesheet" href="./style.css" />
+<link rel="stylesheet" href="./animations.css" />
+<link rel="stylesheet" href="./responsive.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Lumière Events","url":"https://lumiere-events.com","logo":"","sameAs":[]}
+</script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="logo-anim">
+      <span class="logo-mark">L</span>
+      <span class="logo-text">Lumière</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-percent" id="progressPercent">0%</div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="brand">
+      <span class="brand-mark">L</span>
+      <span class="brand-name">Lumière<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <div class="nav-link has-mega">Services <i class="fa-solid fa-chevron-down"></i>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h5>Celebrations</h5>
+            <a href="#services">Weddings</a>
+            <a href="#services">Birthdays</a>
+            <a href="#services">Private Parties</a>
+            <a href="#services">Destination Weddings</a>
+          </div>
+          <div class="mega-col">
+            <h5>Corporate</h5>
+            <a href="#services">Conferences</a>
+            <a href="#services">Product Launches</a>
+            <a href="#services">Award Ceremonies</a>
+            <a href="#services">VIP Management</a>
+          </div>
+          <div class="mega-col">
+            <h5>Creative</h5>
+            <a href="#services">Concerts</a>
+            <a href="#services">Fashion Shows</a>
+            <a href="#services">Live Streaming</a>
+            <a href="#services">Event Marketing</a>
+          </div>
+        </div>
+      </div>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#packages" class="nav-link">Packages</a>
+      <a href="#blog" class="nav-link">Blog</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <a href="#contact" class="btn-primary magnetic"><span>Book Event</span><i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="particlesCanvas"></canvas>
+  </div>
+  <div class="hero-content">
+    <div class="badge-pill" data-aos="fade-down"><span class="dot"></span> Award-Winning Event Agency · Since 2010</div>
+    <h1 class="hero-title" data-aos="fade-up">
+      We Create <span class="gradient-text">Extraordinary</span><br />
+      Events That <span class="gradient-text-2">Inspire</span>.
+    </h1>
+    <p class="hero-sub" data-aos="fade-up" data-aos-delay="150">
+      <span id="typed"></span>
+    </p>
+    <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+      <a href="#contact" class="btn-primary magnetic"><span>Book Your Event</span> <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="#gallery" class="btn-ghost magnetic"><i class="fa-solid fa-play"></i> <span>Explore Gallery</span></a>
+    </div>
+    <div class="hero-stats" data-aos="fade-up" data-aos-delay="450">
+      <div><b class="counter" data-target="5000">0</b>+<span>Events</span></div>
+      <div><b class="counter" data-target="500">0</b>+<span>Clients</span></div>
+      <div><b class="counter" data-target="50">0</b>+<span>Awards</span></div>
+      <div><b class="counter" data-target="15">0</b>+<span>Years</span></div>
+    </div>
+  </div>
+  <div class="hero-float f1"><i class="fa-solid fa-champagne-glasses"></i></div>
+  <div class="hero-float f2"><i class="fa-solid fa-star"></i></div>
+  <div class="hero-float f3"><i class="fa-solid fa-heart"></i></div>
+  <div class="hero-float f4"><i class="fa-solid fa-music"></i></div>
+  <a href="#clients" class="scroll-indicator"><span></span> Scroll</a>
+</section>
+
+<!-- ============ CLIENTS ============ -->
+<section class="clients" id="clients">
+  <div class="container">
+    <p class="section-eyebrow center">Trusted by top brands worldwide</p>
+    <div class="logo-marquee">
+      <div class="logo-track">
+        <span>GOOGLE</span><span>MICROSOFT</span><span>MERCEDES</span><span>APPLE</span><span>NIKE</span><span>DIOR</span><span>ROLEX</span><span>SPOTIFY</span>
+        <span>GOOGLE</span><span>MICROSOFT</span><span>MERCEDES</span><span>APPLE</span><span>NIKE</span><span>DIOR</span><span>ROLEX</span><span>SPOTIFY</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual" data-aos="fade-right">
+      <div class="about-img-wrap">
+        <img loading="lazy" alt="About Lumière events" src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900&q=80" />
+        <div class="floating-card fc1"><i class="fa-solid fa-award"></i><div><b>Awwwards</b><span>Site of the Day</span></div></div>
+        <div class="floating-card fc2"><i class="fa-solid fa-users"></i><div><b>500+</b><span>Happy Clients</span></div></div>
+      </div>
+    </div>
+    <div class="about-copy" data-aos="fade-left">
+      <p class="section-eyebrow">About Us</p>
+      <h2 class="section-title">Crafting <span class="gradient-text">unforgettable</span> moments since 2010.</h2>
+      <p class="section-lead">From intimate ceremonies to global brand activations, we blend creative direction, meticulous planning and world-class production to deliver experiences that live beyond the night.</p>
+      <ul class="feature-list">
+        <li><i class="fa-solid fa-check"></i> End-to-end creative direction & production</li>
+        <li><i class="fa-solid fa-check"></i> Global network of vendors & venues</li>
+        <li><i class="fa-solid fa-check"></i> 24/7 dedicated event concierge</li>
+      </ul>
+      <a href="#contact" class="btn-primary magnetic"><span>Start a Project</span><i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">What We Do</p>
+      <h2 class="section-title">Premium services, <span class="gradient-text">tailored</span> to you.</h2>
+    </div>
+    <div class="services-grid">
+      <!-- 16 cards -->
+      <!-- populated -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why section" id="why">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Why Choose Us</p>
+      <h2 class="section-title">A decade of <span class="gradient-text">excellence</span>.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card glass" data-aos="fade-up"><div class="why-num counter" data-target="1000">0</div><span>+</span><p>Events Delivered</p></div>
+      <div class="why-card glass" data-aos="fade-up" data-aos-delay="100"><div class="why-num counter" data-target="500">0</div><span>+</span><p>Global Clients</p></div>
+      <div class="why-card glass" data-aos="fade-up" data-aos-delay="200"><div class="why-num counter" data-target="150">0</div><span>+</span><p>Corporate Projects</p></div>
+      <div class="why-card glass" data-aos="fade-up" data-aos-delay="300"><div class="why-num counter" data-target="15">0</div><span>+</span><p>Years Experience</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED / GALLERY ============ -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Featured Events</p>
+      <h2 class="section-title">A glimpse of our <span class="gradient-text">craft</span>.</h2>
+    </div>
+    <div class="filter-bar" data-aos="fade-up">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="wedding">Weddings</button>
+      <button class="chip" data-filter="corporate">Corporate</button>
+      <button class="chip" data-filter="concert">Concerts</button>
+      <button class="chip" data-filter="launch">Launches</button>
+    </div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+
+<!-- ============ VIDEO ============ -->
+<section class="video-section section">
+  <div class="video-inner" data-aos="zoom-in">
+    <img loading="lazy" alt="Event highlight reel" src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600&q=80" />
+    <div class="video-overlay"></div>
+    <button class="play-btn" id="playBtn" aria-label="Play showreel"><i class="fa-solid fa-play"></i></button>
+    <div class="video-text">
+      <h3>Watch our 2025 Showreel</h3>
+      <p>3 minutes of magic, stages and standing ovations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process section" id="process">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Our Process</p>
+      <h2 class="section-title">From idea to <span class="gradient-text">standing ovation</span>.</h2>
+    </div>
+    <div class="timeline">
+      <div class="step glass" data-aos="fade-up"><span class="step-n">01</span><h4>Consultation</h4><p>We listen, learn and align on vision, scale, and budget.</p></div>
+      <div class="step glass" data-aos="fade-up" data-aos-delay="100"><span class="step-n">02</span><h4>Planning</h4><p>Detailed roadmap, timeline, and vendor curation.</p></div>
+      <div class="step glass" data-aos="fade-up" data-aos-delay="200"><span class="step-n">03</span><h4>Design</h4><p>Creative direction, mood boards & 3D previsualization.</p></div>
+      <div class="step glass" data-aos="fade-up" data-aos-delay="300"><span class="step-n">04</span><h4>Execution</h4><p>Flawless on-site production with a dedicated crew.</p></div>
+      <div class="step glass" data-aos="fade-up" data-aos-delay="400"><span class="step-n">05</span><h4>Success</h4><p>Post-event analytics, highlight film and celebration.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PACKAGES ============ -->
+<section class="packages section" id="packages">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Event Packages</p>
+      <h2 class="section-title">Choose your <span class="gradient-text">experience</span>.</h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card glass tilt" data-aos="fade-up">
+        <h4>Silver</h4>
+        <div class="price"><b>$4,900</b><span>/event</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Up to 100 guests</li>
+          <li><i class="fa-solid fa-check"></i> Basic decoration</li>
+          <li><i class="fa-solid fa-check"></i> Standard photography</li>
+          <li><i class="fa-solid fa-check"></i> 6-hour coverage</li>
+          <li><i class="fa-solid fa-check"></i> Email support</li>
+        </ul>
+        <a href="#contact" class="btn-ghost magnetic"><span>Choose Silver</span></a>
+      </div>
+      <div class="price-card glass tilt popular" data-aos="fade-up" data-aos-delay="120">
+        <span class="badge-pop">Most Popular</span>
+        <h4>Gold</h4>
+        <div class="price"><b>$9,900</b><span>/event</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Up to 300 guests</li>
+          <li><i class="fa-solid fa-check"></i> Premium decor & lighting</li>
+          <li><i class="fa-solid fa-check"></i> Cinema-grade photo + video</li>
+          <li><i class="fa-solid fa-check"></i> 12-hour coverage</li>
+          <li><i class="fa-solid fa-check"></i> Priority concierge</li>
+        </ul>
+        <a href="#contact" class="btn-primary magnetic"><span>Choose Gold</span></a>
+      </div>
+      <div class="price-card glass tilt" data-aos="fade-up" data-aos-delay="240">
+        <h4>Platinum</h4>
+        <div class="price"><b>$19,900</b><span>/event</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Unlimited guests</li>
+          <li><i class="fa-solid fa-check"></i> Bespoke creative direction</li>
+          <li><i class="fa-solid fa-check"></i> Drone + multi-cam production</li>
+          <li><i class="fa-solid fa-check"></i> Full-day coverage</li>
+          <li><i class="fa-solid fa-check"></i> 24/7 dedicated team</li>
+        </ul>
+        <a href="#contact" class="btn-ghost magnetic"><span>Choose Platinum</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Testimonials</p>
+      <h2 class="section-title">Loved by <span class="gradient-text">people & brands</span>.</h2>
+    </div>
+    <div class="swiper testimonial-swiper" data-aos="fade-up">
+      <div class="swiper-wrapper" id="testiWrap"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="team section" id="team">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Meet the Team</p>
+      <h2 class="section-title">The <span class="gradient-text">creatives</span> behind the magic.</h2>
+    </div>
+    <div class="team-grid" id="teamGrid"></div>
+  </div>
+</section>
+
+<!-- ============ CALENDAR / UPCOMING ============ -->
+<section class="calendar section" id="calendar">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Upcoming</p>
+      <h2 class="section-title">Next big <span class="gradient-text">moment</span>.</h2>
+    </div>
+    <div class="countdown-wrap glass" data-aos="zoom-in">
+      <div>
+        <h3>Vienna Gala Night · New Year 2027</h3>
+        <p>Palais Liechtenstein · Black tie · 500 guests</p>
+        <a href="#contact" class="btn-primary magnetic"><span>Register Interest</span><i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="countdown" id="countdown">
+        <div><b id="cdD">00</b><span>Days</span></div>
+        <div><b id="cdH">00</b><span>Hours</span></div>
+        <div><b id="cdM">00</b><span>Min</span></div>
+        <div><b id="cdS">00</b><span>Sec</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="blog section" id="blog">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <p class="section-eyebrow">Journal</p>
+      <h2 class="section-title">Latest from the <span class="gradient-text">blog</span>.</h2>
+    </div>
+    <div class="blog-grid" id="blogGrid"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq section" id="faq">
+  <div class="container faq-container">
+    <div class="section-head" data-aos="fade-up">
+      <p class="section-eyebrow">FAQ</p>
+      <h2 class="section-title">Questions, <span class="gradient-text">answered</span>.</h2>
+      <p class="section-lead">Everything you need to know before working with us.</p>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact section" id="contact">
+  <div class="container contact-grid">
+    <div data-aos="fade-right">
+      <p class="section-eyebrow">Contact</p>
+      <h2 class="section-title">Let's build your <span class="gradient-text">next event</span>.</h2>
+      <p class="section-lead">Tell us about your vision. We'll get back to you in 24 hours.</p>
+      <ul class="contact-info">
+        <li><i class="fa-solid fa-location-dot"></i> 221B Luxury Ave, New York, USA</li>
+        <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+        <li><i class="fa-solid fa-envelope"></i> hello@lumiere-events.com</li>
+      </ul>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <form class="contact-form glass" id="contactForm" data-aos="fade-left" novalidate>
+      <div class="field"><input type="text" id="fName" required /><label>Full name</label></div>
+      <div class="field"><input type="email" id="fEmail" required /><label>Email address</label></div>
+      <div class="field"><input type="text" id="fEvent" required /><label>Event type</label></div>
+      <div class="field"><textarea id="fMsg" rows="5" required></textarea><label>Tell us about your event</label></div>
+      <button type="submit" class="btn-primary magnetic full"><span>Send Message</span><i class="fa-solid fa-paper-plane"></i></button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="brand">
+        <span class="brand-mark">L</span>
+        <span class="brand-name">Lumière<span class="brand-dot">.</span></span>
+      </a>
+      <p class="footer-copy">Crafting extraordinary events across the globe. Award-winning creative direction, production and hospitality.</p>
+      <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('input').value=''; toast('Subscribed!');">
+        <input type="email" placeholder="Your email" required />
+        <button class="btn-primary"><i class="fa-solid fa-arrow-right" style="margin-left: 15px;"></i></button>
+      </form>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#team">Team</a><a href="#blog">Blog</a>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h5>Instagram</h5>
+      <div class="ig-grid" id="igGrid"></div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <p>© <span id="year"></span> Lumière Events. All rights reserved.</p>
+    <div class="socials small">
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING ACTIONS ============ -->
+<a href="https://wa.me/15551234567" class="fab fab-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<a href="tel:+15551234567" class="fab fab-call" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+<button class="fab fab-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ============ CHAT WIDGET ============ -->
+<div class="chat-widget">
+  <button class="chat-toggle" id="chatToggle" aria-label="Open chat"><i class="fa-solid fa-comments"></i></button>
+  <div class="chat-panel glass" id="chatPanel">
+    <div class="chat-head"><b>Ask Lumi ✨</b><span>AI Concierge · online</span></div>
+    <div class="chat-body">
+      <div class="msg bot">Hi 👋 I'm Lumi. How can I help plan your event?</div>
+    </div>
+    <div class="chat-input"><input placeholder="Type your message..." /><button><i class="fa-solid fa-paper-plane"></i></button></div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox"><button class="lb-close">&times;</button><img id="lbImg" alt="" /></div>
+
+<!-- ============ VIDEO MODAL ============ -->
+<div class="video-modal" id="videoModal">
+  <button class="lb-close">&times;</button>
+  <iframe id="ytFrame" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+</div>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast"></div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.8.0/countUp.umd.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>
